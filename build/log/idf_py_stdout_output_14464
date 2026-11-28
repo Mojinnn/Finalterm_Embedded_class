@@ -1,0 +1,540 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x1738
+load:0x403cc710,len:0xb9c
+load:0x403ce710,len:0x2e4c
+entry 0x403cc71a
+[0;32mI (21) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (21) boot: compile time Nov 27 2026 12:37:15[0m
+[0;32mI (22) boot: chip revision: v0.4[0m
+[0;32mI (25) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (30) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (34) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Enabling RNG early entropy source...[0m
+[0;32mI (45) boot: Partition Table:[0m
+[0;32mI (48) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0d2e4h ( 53988) map[0m
+[0;32mI (99) esp_image: segment 1: paddr=0001d30c vaddr=3fc8f600 size=017d0h (  6096) load[0m
+[0;32mI (101) esp_image: segment 2: paddr=0001eae4 vaddr=40380000 size=01534h (  5428) load[0m
+[0;32mI (108) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=1fcdch (130268) map[0m
+[0;32mI (136) esp_image: segment 4: paddr=0003fd04 vaddr=40381534 size=0df38h ( 57144) load[0m
+[0;32mI (155) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (160) boot: Disabling RNG early entropy source...[0m
+[0;32mI (167) cpu_start: Unicore app[0m
+[0;32mI (176) cpu_start: Pro cpu start user code[0m
+[0;32mI (176) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (180) app_init: Application information:[0m
+[0;32mI (180) app_init: Project name:     final_project[0m
+[0;32mI (184) app_init: App version:      v5.3.1-dirty[0m
+[0;32mI (189) app_init: Compile time:     Nov 27 2026 12:36:59[0m
+[0;32mI (195) app_init: ELF file SHA256:  1a9bbe4c7...[0m
+[0;32mI (200) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (206) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (211) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (216) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (220) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (228) heap_init: At 3FC91E90 len 0002E170 (184 KiB): RAM[0m
+[0;32mI (234) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (241) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (248) heap_init: At 50000200 len 00001DE8 (7 KiB): RTCRAM[0m
+[0;32mI (255) spi_flash: detected chip: generic[0m
+[0;32mI (259) spi_flash: flash io: dio[0m
+[0;33mW (262) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (276) ADC: legacy driver is deprecated, please migrate to `esp_adc/adc_oneshot.h`[0m
+[0;32mI (284) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (291) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (299) main_task: Started on CPU0[0m
+[0;32mI (299) main_task: Calling app_main()[0m
+[0;32mI (299) gpio: GPIO[19]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:2 [0m
+[0;32mI (309) gpio: GPIO[20]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:2 [0m
+[0;31mE (319) gpio: gpio_install_isr_service(502): GPIO isr service already installed[0m
+Failed to config button GPIO 20 and isr. 
+[0;32mI (329) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (339) gpio: GPIO[5]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (349) gpio: GPIO[10]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (359) gpio: GPIO[3]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (589) gpio: GPIO[8]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+Humidity = 796
+Temperature = 258
+Light = 2250
+[0;32mI (609) main_task: Returned from app_main()[0m
+Light = 2039
+Light = 2046
+Humidity = 796
+Temperature = 258
+Light = 2050
+Light = 2053
+Humidity = 796
+Temperature = 258
+Light = 2055
+Light = 2060
+Humidity = 796
+Temperature = 258
+Light = 2057
+Light = 2060
+Humidity = 796
+Temperature = 258
+Light = 2057
+Light = 2056
+Humidity = 796
+Temperature = 258
+Light = 2061
+Light = 2053
+Humidity = 796
+Temperature = 258
+Light = 2063
+Light = 2059
+Humidity = 796
+Temperature = 258
+Light = 2060
+Light = 2053
+Humidity = 796
+Temperature = 258
+Light = 2057
+Light = 2059
+Humidity = 796
+Temperature = 258
+Light = 2060
+Light = 3196
+Humidity = 795
+Temperature = 258
+Light = 666
+Light = 412
+Humidity = 796
+Temperature = 258
+Light = 409
+Light = 424
+Humidity = 795
+Temperature = 258
+Light = 398
+Light = 396
+Humidity = 795
+Temperature = 258
+Light = 556
+Light = 2316
+Humidity = 796
+Temperature = 259
+Light = 2155
+Light = 2136
+Humidity = 795
+Temperature = 259
+Light = 2106
+Light = 2105
+Humidity = 795
+Temperature = 259
+Light = 2096
+Light = 2088
+Humidity = 795
+Temperature = 259
+Light = 2094
+Light = 2072
+Humidity = 795
+Temperature = 259
+Light = 2075
+Light = 2073
+Humidity = 795
+Temperature = 259
+Light = 2071
+Light = 2071
+Humidity = 795
+Temperature = 259
+Light = 2074
+Light = 2071
+Humidity = 795
+Temperature = 259
+Light = 2068
+Light = 2076
+Humidity = 795
+Temperature = 259
+Light = 2070
+Light = 2075
+Humidity = 795
+Temperature = 259
+Light = 2064
+Light = 2070
+Humidity = 795
+Temperature = 259
+Light = 2068
+Light = 2072
+Humidity = 794
+Temperature = 259
+Light = 2066
+Light = 2073
+Humidity = 794
+Temperature = 259
+Light = 2071
+Light = 2071
+Humidity = 794
+Temperature = 259
+Light = 2072
+Light = 2073
+Humidity = 794
+Temperature = 259
+Light = 2077
+Light = 2072
+Humidity = 795
+Temperature = 259
+Light = 2074
+Light = 2072
+Humidity = 794
+Temperature = 259
+Light = 2072
+Light = 2070
+Humidity = 795
+Temperature = 259
+Light = 2070
+Light = 2086
+Humidity = 795
+Temperature = 259
+Light = 2069
+Light = 2076
+Humidity = 795
+Temperature = 259
+Light = 2068
+Light = 2067
+Humidity = 795
+Temperature = 259
+Light = 2067
+Light = 2067
+Humidity = 795
+Temperature = 259
+Light = 2068
+Light = 2065
+Humidity = 795
+Temperature = 259
+Light = 2066
+Light = 2066
+Humidity = 795
+Temperature = 259
+Light = 2069
+Light = 2067
+Humidity = 795
+Temperature = 259
+Light = 2067
+Light = 2069
+Humidity = 795
+Temperature = 260
+Light = 2066
+Light = 2065
+Humidity = 795
+Temperature = 260
+Light = 2065
+Light = 2069
+Humidity = 796
+Temperature = 260
+Light = 2072
+Light = 2072
+===========Light mode: MANUAL===========
+Humidity = 795
+Temperature = 260
+Light = 2068
+Light = 2250
+Humidity = 795
+Temperature = 260
+Light = 2250
+Light = 2251
+Humidity = 795
+Temperature = 260
+Light = 2250
+===========Light mode: AUTO===========
+Light = 2251
+Humidity = 795
+Temperature = 260
+Light = 2059
+Light = 2058
+Humidity = 795
+Temperature = 260
+Light = 2172
+Light = 2068
+Humidity = 795
+Temperature = 260
+Light = 2068
+Light = 2063
+Humidity = 795
+Temperature = 260
+Light = 2060
+Light = 2061
+Humidity = 795
+Temperature = 260
+Light = 2069
+Light = 2060
+Humidity = 795
+Temperature = 260
+Light = 2066
+Light = 2066
+Light = 2076
+Humidity = 795
+Temperature = 260
+Light = 2077
+Light = 2069
+Humidity = 795
+Temperature = 260
+Light = 2070
+Light = 2072
+Humidity = 795
+Temperature = 260
+Light = 2072
+Light = 2074
+Humidity = 795
+Temperature = 260
+Light = 2072
+Light = 2068
+Humidity = 795
+Temperature = 260
+Light = 2066
+Light = 2066
+Humidity = 794
+Temperature = 260
+Light = 2070
+Light = 2074
+Humidity = 795
+Temperature = 260
+Light = 2066
+Light = 2068
+Humidity = 795
+Temperature = 260
+Light = 2071
+Light = 2064
+Humidity = 795
+Temperature = 260
+Light = 2071
+Light = 2073
+Humidity = 795
+Temperature = 260
+Light = 2080
+Light = 2081
+Humidity = 795
+Temperature = 260
+Light = 2074
+Light = 2080
+Humidity = 794
+Temperature = 260
+Light = 2083
+Light = 2072
+Humidity = 794
+Temperature = 260
+Light = 2073
+Light = 2072
+Humidity = 794
+Temperature = 260
+Light = 2082
+Light = 2078
+Humidity = 794
+Temperature = 260
+Light = 2071
+Light = 2062
+Humidity = 794
+Temperature = 260
+Light = 2062
+Light = 2065
+Humidity = 794
+Temperature = 260
+Light = 2064
+Light = 2069
+Humidity = 794
+Temperature = 260
+Light = 2060
+Light = 2062
+Humidity = 794
+Temperature = 260
+Light = 2059
+Light = 2059
+Humidity = 794
+Temperature = 260
+Light = 2057
+Light = 2057
+Humidity = 793
+Temperature = 260
+Light = 2056
+Light = 2060
+Humidity = 793
+Temperature = 260
+Light = 2060
+Light = 2057
+Humidity = 793
+Temperature = 260
+Light = 2060
+Light = 2059
+Humidity = 794
+Temperature = 260
+Light = 2060
+Light = 2057
+Humidity = 793
+Temperature = 260
+Light = 2058
+Light = 2059
+Humidity = 793
+Temperature = 260
+Light = 2059
+Light = 2059
+Humidity = 793
+Temperature = 260
+Light = 2059
+Light = 2059
+Humidity = 793
+Temperature = 260
+Light = 2060
+Light = 2059
+Humidity = 793
+Temperature = 260
+Light = 2059
+Light = 2060
+Humidity = 792
+Temperature = 260
+Light = 2059
+Light = 2061
+Humidity = 792
+Temperature = 260
+Light = 2059
+Light = 2060
+Humidity = 792
+Temperature = 260
+Light = 2061
+Light = 2062
+Humidity = 792
+Temperature = 260
+Light = 2058
+Light = 2059
+Humidity = 792
+Temperature = 260
+Light = 2062
+Light = 2060
+Humidity = 792
+Temperature = 260
+Light = 2059
+Light = 2058
+Humidity = 792
+Temperature = 260
+Light = 2060
+Light = 2060
+Humidity = 791
+Temperature = 260
+Light = 2060
+Light = 2062
+Humidity = 792
+Temperature = 260
+Light = 2062
+Light = 2063
+Humidity = 791
+Temperature = 260
+Light = 2061
+Light = 2060
+Humidity = 791
+Temperature = 260
+Light = 2062
+Light = 2061
+Humidity = 791
+Temperature = 260
+Light = 2060
+Light = 2063
+Humidity = 791
+Temperature = 260
+Light = 2068
+Light = 2061
+Humidity = 791
+Temperature = 260
+Light = 2054
+Light = 2053
+Humidity = 791
+Temperature = 260
+Light = 2057
+Light = 2056
+Humidity = 791
+Temperature = 260
+Light = 2057
+Light = 2058
+Humidity = 791
+Temperature = 260
+Light = 2057
+Light = 2057
+Humidity = 791
+Temperature = 260
+Light = 2053
+Light = 2057
+Humidity = 791
+Temperature = 260
+Light = 2055
+Light = 2055
+Humidity = 791
+Temperature = 259
+Light = 2056
+Light = 2055
+Humidity = 790
+Temperature = 259
+Light = 2057
+Light = 2056
+Light = 2056
+Humidity = 790
+Temperature = 259
+Light = 2056
+Light = 2055
+Humidity = 790
+Temperature = 259
+Light = 2051
+Light = 2054
+Humidity = 790
+Temperature = 259
+Light = 2049
+Light = 2053
+Humidity = 790
+Temperature = 259
+Light = 2052
+Light = 2052
+Humidity = 790
+Temperature = 259
+Light = 2052
+Light = 2055
+Humidity = 790
+Temperature = 259
+Light = 2052
+Light = 2051
+Humidity = 790
+Temperature = 259
+Light = 2053
+Light = 2053
+Humidity = 790
+Temperature = 259
+Light = 2055
+Light = 2054
+Humidity = 790
+Temperature = 259
+Light = 2055
+Light = 2056
+Humidity = 790
+Temperature = 259
+Light = 2049
+Light = 2057
+Humidity = 790
+Temperature = 259
+Light = 2052
+Light = 2054
+Humidity = 790
+Temperature = 259
+Light = 2055
+Light = 2053
+Humidity = 790
+Temperature = 259
+Light = 2058
+Light = 2071
+Humidity = 790
+Temperature = 259
+Light = 2060
+Light = 2066
+Humidity = 790
+Temperature = 259
+Light = 3246
+Light = 3243
+Humidity = 790
+Temperature = 259
+Light = 3158
+Light = 3159
+Humidity = 790
+Temperature = 259
+Light = 3130

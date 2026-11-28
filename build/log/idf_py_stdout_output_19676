@@ -1,0 +1,148 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xd (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x1738
+load:0x403cc710,len:0xb9c
+load:0x403ce710,len:0x2e4c
+entry 0x403cc71a
+[0;32mI (21) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (21) boot: compile time Nov 27 2026 12:37:15[0m
+[0;32mI (22) boot: chip revision: v0.4[0m
+[0;32mI (25) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (30) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (34) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (45) boot: Partition Table:[0m
+[0;32mI (48) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0d09ch ( 53404) map[0m
+[0;32mI (99) esp_image: segment 1: paddr=0001d0c4 vaddr=3fc8f400 size=017d0h (  6096) load[0m
+[0;32mI (100) esp_image: segment 2: paddr=0001e89c vaddr=40380000 size=0177ch (  6012) load[0m
+[0;32mI (108) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=1f838h (129080) map[0m
+[0;32mI (138) esp_image: segment 4: paddr=0003f860 vaddr=4038177c size=0db20h ( 56096) load[0m
+[0;32mI (153) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (158) boot: Disabling RNG early entropy source...[0m
+[0;32mI (165) cpu_start: Unicore app[0m
+[0;32mI (173) cpu_start: Pro cpu start user code[0m
+[0;32mI (173) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (178) app_init: Application information:[0m
+[0;32mI (178) app_init: Project name:     final_project[0m
+[0;32mI (182) app_init: App version:      v5.3.1-dirty[0m
+[0;32mI (187) app_init: Compile time:     Nov 27 2026 12:36:59[0m
+[0;32mI (193) app_init: ELF file SHA256:  79f96e65a...[0m
+[0;32mI (198) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (204) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (208) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (213) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (218) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (225) heap_init: At 3FC91C80 len 0002E380 (184 KiB): RAM[0m
+[0;32mI (232) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (239) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (246) heap_init: At 50000200 len 00001DE8 (7 KiB): RTCRAM[0m
+[0;32mI (253) spi_flash: detected chip: generic[0m
+[0;32mI (257) spi_flash: flash io: dio[0m
+[0;33mW (260) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (274) ADC: legacy driver is deprecated, please migrate to `esp_adc/adc_oneshot.h`[0m
+[0;32mI (282) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (289) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (298) main_task: Started on CPU0[0m
+[0;32mI (298) main_task: Calling app_main()[0m
+[0;32mI (298) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (308) gpio: GPIO[5]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (318) gpio: GPIO[10]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (328) gpio: GPIO[3]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (558) gpio: GPIO[8]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+Humidity = 786
+Temperature = 259
+Light = 3434
+[0;32mI (578) main_task: Returned from app_main()[0m
+Light = 3434
+Light = 3436
+Humidity = 786
+Temperature = 259
+Light = 3436
+Light = 3435
+Humidity = 786
+Temperature = 259
+Light = 3436
+Light = 3434
+Humidity = 786
+Temperature = 259
+Light = 3433
+Light = 3409
+Humidity = 786
+Temperature = 259
+Light = 3411
+Light = 2958
+Humidity = 786
+Temperature = 259
+Light = 2283
+Light = 2183
+Humidity = 786
+Temperature = 259
+Light = 2185
+Light = 2185
+Humidity = 786
+Temperature = 259
+Light = 2185
+Light = 2196
+Humidity = 786
+Temperature = 259
+Light = 2718
+Light = 3084
+Humidity = 785
+Temperature = 259
+Light = 4095
+Light = 4095
+Humidity = 785
+Temperature = 259
+Light = 4095
+Light = 4095
+Humidity = 785
+Temperature = 259
+Light = 4095
+Light = 4095
+Humidity = 785
+Temperature = 259
+Light = 3650
+Light = 3000
+Humidity = 785
+Temperature = 259
+Light = 3019
+Light = 3018
+Humidity = 786
+Temperature = 259
+Light = 3017
+Light = 3018
+Humidity = 785
+Temperature = 259
+Light = 3016
+Light = 3019
+Humidity = 785
+Temperature = 259
+Light = 3020
+Light = 3022
+Humidity = 785
+Temperature = 259
+Light = 3019
+Light = 3018
+Humidity = 785
+Temperature = 259
+Light = 3016
+Light = 3017
+Humidity = 785
+Temperature = 259
+Light = 3017
+Light = 3017
+Humidity = 784
+Temperature = 259
+Light = 3017
+Light = 3018
+Humidity = 786
+Temperature = 259
+Light = 3018

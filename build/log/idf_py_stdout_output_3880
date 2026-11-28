@@ -1,0 +1,1234 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xc (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x1738
+load:0x403cc710,len:0xb9c
+load:0x403ce710,len:0x2e4c
+entry 0x403cc71a
+[0;32mI (21) boot: ESP-IDF v5.3.1-dirty 2nd stage bootloader[0m
+[0;32mI (21) boot: compile time Nov 27 2026 12:37:15[0m
+[0;32mI (22) boot: chip revision: v0.4[0m
+[0;32mI (25) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (30) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (35) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (39) boot: Enabling RNG early entropy source...[0m
+[0;32mI (45) boot: Partition Table:[0m
+[0;32mI (48) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (55) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (63) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (70) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (78) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=0d4f4h ( 54516) map[0m
+[0;32mI (99) esp_image: segment 1: paddr=0001d51c vaddr=3fc8fa00 size=017d0h (  6096) load[0m
+[0;32mI (100) esp_image: segment 2: paddr=0001ecf4 vaddr=40380000 size=01324h (  4900) load[0m
+[0;32mI (108) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=1fd18h (130328) map[0m
+[0;32mI (136) esp_image: segment 4: paddr=0003fd40 vaddr=40381324 size=0e608h ( 58888) load[0m
+[0;32mI (152) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (155) boot: Disabling RNG early entropy source...[0m
+[0;32mI (164) cpu_start: Unicore app[0m
+[0;32mI (172) cpu_start: Pro cpu start user code[0m
+[0;32mI (172) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (175) app_init: Application information:[0m
+[0;32mI (175) app_init: Project name:     final_project[0m
+[0;32mI (181) app_init: App version:      v5.3.1-dirty[0m
+[0;32mI (186) app_init: Compile time:     Nov 27 2026 12:36:59[0m
+[0;32mI (192) app_init: ELF file SHA256:  51bd64d4d...[0m
+[0;32mI (197) app_init: ESP-IDF:          v5.3.1-dirty[0m
+[0;32mI (202) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (207) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (212) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (217) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (224) heap_init: At 3FC92290 len 0002DD70 (183 KiB): RAM[0m
+[0;32mI (230) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (237) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (244) heap_init: At 50000200 len 00001DE8 (7 KiB): RTCRAM[0m
+[0;32mI (251) spi_flash: detected chip: generic[0m
+[0;32mI (255) spi_flash: flash io: dio[0m
+[0;33mW (259) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (272) ADC: legacy driver is deprecated, please migrate to `esp_adc/adc_oneshot.h`[0m
+[0;32mI (281) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (287) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (295) main_task: Started on CPU0[0m
+[0;32mI (295) main_task: Calling app_main()[0m
+[0;32mI (295) gpio: GPIO[2]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:2 [0m
+[0;32mI (305) gpio: GPIO[19]| InputEn: 1| OutputEn: 0| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:2 [0m
+Button GPIO configuration successful!
+[0;32mI (325) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (325) gpio: GPIO[5]| InputEn: 1| OutputEn: 1| OpenDrain: 1| Pullup: 1| Pulldown: 0| Intr:0 [0m
+[0;32mI (335) gpio: GPIO[10]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (345) gpio: GPIO[3]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (575) gpio: GPIO[8]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 1| Pulldown: 0| Intr:0 [0m
+Humidity = 759
+Temperature = 266
+Light = 2749
+[0;32mI (595) main_task: Returned from app_main()[0m
+Light = 1812
+Light = 1879
+Humidity = 759
+Temperature = 266
+Light = 1890
+Light = 1921
+Humidity = 760
+Temperature = 266
+=========== LIGHT MODE: MANUAL ===========
+Light = 1961
+Light = 1955
+Humidity = 761
+Temperature = 266
+Light = 1955
+Light = 1957
+Humidity = 761
+Temperature = 266
+Light = 1956
+Light = 1955
+Humidity = 761
+Temperature = 266
+Light = 1944
+Light = 1944
+Humidity = 762
+Temperature = 267
+Light = 1944
+Light = 1951
+Humidity = 762
+Temperature = 267
+Light = 1950
+Light = 1952
+Humidity = 762
+Temperature = 267
+Light = 1950
+Light = 1950
+Humidity = 762
+Temperature = 267
+Light = 1952
+Light = 1936
+Humidity = 762
+Temperature = 267
+Light = 1946
+Light = 1951
+Humidity = 762
+Temperature = 267
+Light = 1932
+Light = 1977
+Humidity = 763
+Temperature = 267
+Light = 2362
+Light = 1977
+Humidity = 764
+Temperature = 267
+Light = 1668
+Light = 1416
+Humidity = 764
+Temperature = 267
+Light = 1786
+Light = 1932
+Humidity = 765
+Temperature = 267
+Light = 1963
+Light = 1895
+Humidity = 765
+Temperature = 267
+Light = 1783
+Light = 1850
+Humidity = 766
+Temperature = 267
+Light = 1938
+Light = 1934
+Humidity = 765
+Temperature = 267
+Light = 1944
+Light = 1927
+Humidity = 766
+Temperature = 268
+Light = 1922
+Light = 1832
+Humidity = 766
+Temperature = 268
+Light = 1738
+Light = 1730
+Humidity = 766
+Temperature = 268
+Light = 1650
+=========== LIGHT MODE: AUTO ===========
+Light = 1579
+Humidity = 766
+Temperature = 268
+Light = 1701
+Light = 1782
+Humidity = 767
+Temperature = 268
+Light = 1764
+Light = 1773
+Humidity = 767
+Temperature = 268
+Light = 1772
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+Light = 1677
+=========== LIGHT MODE: MANUAL ===========
+Humidity = 768
+Temperature = 268
+=========== LIGHT MODE: AUTO ===========
+Light = 1690
+Light = 1689
+Humidity = 768
+Temperature = 268
+Light = 1684
+Light = 1687
+Humidity = 768
+Temperature = 268
+Light = 1633
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+Light = 1674
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+Humidity = 768
+Temperature = 268
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+Light = 1677
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+Light = 1691
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+Humidity = 768
+Temperature = 268
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+Light = 1720
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+Light = 1754
+=========== LIGHT MODE: AUTO ===========
+Humidity = 768
+Temperature = 268
+Light = 1671
+Light = 1644
+Humidity = 767
+Temperature = 268
+Light = 1604
+Light = 1641
+Humidity = 767
+Temperature = 269
+Light = 1628
+Light = 1612
+Humidity = 767
+Temperature = 268
+Light = 1787
+Light = 1784
+Humidity = 767
+Temperature = 268
+Light = 1786
+Light = 1784
+Humidity = 767
+Temperature = 268
+Light = 1784
+Light = 1787
+Humidity = 767
+Temperature = 268
+=========== LIGHT MODE: MANUAL ===========
+Light = 1821
+Light = 1819
+=========== LIGHT MODE: AUTO ===========
+Humidity = 767
+Temperature = 268
+Light = 1820
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+Light = 1818
+Humidity = 767
+Temperature = 268
+Light = 1817
+Light = 1817
+Humidity = 767
+Temperature = 268
+Light = 1817
+Light = 1817
+Humidity = 767
+Temperature = 268
+Light = 1786
+Light = 1787
+Humidity = 767
+Temperature = 268
+Light = 1786
+Light = 1786
+Humidity = 767
+Temperature = 268
+Light = 1787
+Light = 1786
+Humidity = 767
+Temperature = 268
+Light = 1784
+Light = 1786
+Humidity = 766
+Temperature = 268
+Light = 1788
+Light = 1787
+Humidity = 766
+Temperature = 268
+Light = 1796
+Light = 1790
+Humidity = 766
+Temperature = 268
+Light = 1787
+Light = 1789
+=========== LIGHT MODE: MANUAL ===========
+Humidity = 766
+Temperature = 268
+Light = 1824
+Light = 1821
+Humidity = 765
+Temperature = 268
+Light = 1789
+Light = 1795
+Humidity = 766
+Temperature = 268
+Light = 1794
+Light = 1825
+Humidity = 765
+Temperature = 268
+Light = 1804
+Light = 1827
+Light = 1832
+Humidity = 765
+Temperature = 268
+Light = 1830
+Light = 1832
+Humidity = 765
+Temperature = 268
+Light = 1832
+Light = 1831
+Humidity = 765
+Temperature = 268
+Light = 1831
+Light = 1823
+Humidity = 765
+Temperature = 268
+Light = 1819
+Light = 1802
+Humidity = 765
+Temperature = 268
+Light = 1797
+Light = 1791
+Humidity = 765
+Temperature = 268
+Light = 1792
+Light = 1794
+Humidity = 765
+Temperature = 268
+Light = 1794
+Light = 1790
+Humidity = 765
+Temperature = 268
+Light = 1793
+Light = 1812
+Humidity = 765
+Temperature = 268
+Light = 1792
+Light = 1796
+Humidity = 765
+Temperature = 268
+Light = 1795
+Light = 1797
+Humidity = 765
+Temperature = 268
+Light = 1802
+Light = 1803
+Humidity = 765
+Temperature = 268
+Light = 1801
+Light = 3480
+Humidity = 764
+Temperature = 268
+Light = 4095
+Light = 4095
+Humidity = 765
+Temperature = 268
+Light = 4095
+Light = 4080
+Humidity = 765
+Temperature = 268
+Light = 4095
+Light = 4095
+Humidity = 766
+Temperature = 268
+Light = 1901
+Light = 1879
+Humidity = 765
+Temperature = 268
+Light = 1853
+Light = 1851
+Humidity = 766
+Temperature = 268
+Light = 1865
+Light = 1863
+Humidity = 766
+Temperature = 268
+Light = 1856
+Light = 1854
+Humidity = 766
+Temperature = 268
+Light = 1853
+Light = 1851
+Humidity = 766
+Temperature = 268
+Light = 1851
+Light = 1841
+Humidity = 766
+Temperature = 268
+Light = 1864
+Light = 1877
+Humidity = 766
+Temperature = 269
+Light = 1859
+Light = 1856
+Humidity = 766
+Temperature = 269
+Light = 1858
+Light = 1857
+Humidity = 766
+Temperature = 269
+Light = 1854
+Light = 1854
+Humidity = 766
+Temperature = 269
+Light = 1865
+Light = 1884
+Humidity = 766
+Temperature = 269
+Light = 1852
+Light = 1852
+Humidity = 766
+Temperature = 269
+Light = 1853
+Light = 1851
+Humidity = 767
+Temperature = 269
+Light = 1849
+Light = 1851
+Humidity = 767
+Temperature = 269
+Light = 1850
+Light = 1821
+Humidity = 767
+Temperature = 269
+Light = 2122
+Light = 1853
+Humidity = 767
+Temperature = 269
+Light = 1851
+MANUAL LED: OFF
+Light = 2764
+Humidity = 767
+Temperature = 269
+Light = 4095
+Light = 4095
+Humidity = 767
+Temperature = 269
+Light = 4095
+Light = 4095
+Humidity = 767
+Temperature = 269
+Light = 4095
+Light = 4095
+Humidity = 767
+Temperature = 269
+Light = 4095
+Light = 3073
+Humidity = 767
+Temperature = 269
+Light = 2555
+Light = 2529
+Humidity = 767
+Temperature = 269
+Light = 2478
+Light = 2474
+Humidity = 767
+Temperature = 269
+Light = 2474
+Light = 2462
+Humidity = 766
+Temperature = 269
+Light = 2459
+Light = 2600
+Humidity = 766
+Temperature = 269
+Light = 2471
+Light = 2368
+Humidity = 766
+Temperature = 269
+Light = 2301
+Light = 2388
+Humidity = 766
+Temperature = 269
+Light = 2380
+Light = 2542
+Humidity = 765
+Temperature = 269
+Light = 2476
+Light = 2526
+Humidity = 766
+Temperature = 269
+Light = 2528
+Light = 2537
+MANUAL LED: ON
+Humidity = 765
+Temperature = 269
+Light = 2075
+Light = 2073
+Humidity = 766
+Temperature = 269
+Light = 2065
+Light = 2067
+Humidity = 765
+Temperature = 269
+Light = 2065
+Light = 2069
+Humidity = 765
+Temperature = 269
+Light = 2067
+Light = 2064
+Humidity = 765
+Temperature = 269
+Light = 2075
+Light = 2065
+Light = 2061
+Humidity = 765
+Temperature = 269
+Light = 2065
+Light = 2056
+Humidity = 765
+Temperature = 269
+Light = 2062
+Light = 2057
+Humidity = 764
+Temperature = 269
+Light = 2056
+Light = 2056
+Humidity = 764
+Temperature = 269
+Light = 2059
+Light = 2058
+Humidity = 764
+Temperature = 269
+Light = 2057
+Light = 2056
+Humidity = 764
+Temperature = 269
+Light = 2055
+Light = 2048
+Humidity = 764
+Temperature = 269
+Light = 2057
+Light = 2058
+Humidity = 764
+Temperature = 269
+Light = 2051
+Light = 2060
+Humidity = 764
+Temperature = 269
+Light = 2058
+Light = 2054
+Humidity = 764
+Temperature = 269
+Light = 2041
+Light = 2040
+Humidity = 764
+Temperature = 268
+Light = 2080
+Light = 2077
+Humidity = 764
+Temperature = 268
+Light = 2077
+Light = 2078
+Humidity = 764
+Temperature = 268
+Light = 2076
+Light = 2042
+Humidity = 764
+Temperature = 268
+Light = 2717
+Light = 2077
+Humidity = 764
+Temperature = 268
+Light = 2089
+Light = 2088
+Humidity = 764
+Temperature = 268
+Light = 2083
+Light = 2084
+Humidity = 764
+Temperature = 268
+Light = 2091
+Light = 3915
+Humidity = 764
+Temperature = 268
+Light = 3085
+Light = 3212
+Humidity = 764
+Temperature = 268
+Light = 3321
+Light = 3469
+Humidity = 764
+Temperature = 268
+Light = 3548
+Light = 4095
+Humidity = 764
+Temperature = 269
+Light = 3661
+Light = 2825
+Humidity = 764
+Temperature = 269
+Light = 2796
+Light = 2729
+Humidity = 764
+Temperature = 269
+Light = 2661
+Light = 2691
+Humidity = 765
+Temperature = 269
+Light = 2780
+Light = 2775
+Humidity = 765
+Temperature = 269
+Light = 3291
+Light = 3917
+Humidity = 766
+Temperature = 269
+Light = 4095
+Light = 3916
+Humidity = 768
+Temperature = 270
+Light = 4095
+Light = 4095
+Humidity = 768
+Temperature = 270
+Light = 4076
+Light = 3828
+Humidity = 769
+Temperature = 270
+Light = 2096
+Light = 2074
+Humidity = 770
+Temperature = 270
+Light = 2072
+MANUAL LED: OFF
+Light = 2531
+Humidity = 767
+Temperature = 270
+Light = 2524
+Light = 2527
+Humidity = 767
+Temperature = 270
+Light = 2524
+Light = 2525
+Humidity = 767
+Temperature = 270
+Light = 2525
+Light = 2524
+Humidity = 766
+Temperature = 270
+Light = 2526
+Light = 2523
+Humidity = 766
+Temperature = 270
+Light = 2525
+Light = 2523
+Humidity = 766
+Temperature = 270
+Light = 2523
+Light = 2523
+Humidity = 766
+Temperature = 270
+Light = 2524
+Light = 2523
+Humidity = 766
+Temperature = 270
+Light = 2523
+Light = 2524
+Humidity = 766
+Temperature = 270
+Light = 2524
+Light = 2524
+Humidity = 765
+Temperature = 270
+Light = 2523
+Light = 2525
+Humidity = 765
+Temperature = 270
+Light = 2525
+Light = 2525
+Humidity = 765
+Temperature = 270
+Light = 2526
+Light = 2524
+Humidity = 764
+Temperature = 270
+MANUAL LED: ON
+Light = 2046
+Light = 2057
+MANUAL LED: OFF
+MANUAL LED: ON
+MANUAL LED: OFF
+MANUAL LED: ON
+Humidity = 764
+Temperature = 270
+Light = 2060
+MANUAL LED: OFF
+MANUAL LED: ON
+Light = 2137
+Humidity = 764
+Temperature = 270
+Light = 2074
+MANUAL LED: OFF
+MANUAL LED: ON
+Light = 2061
+Humidity = 767
+Temperature = 270
+Light = 2064
+Light = 2063
+MANUAL LED: OFF
+Humidity = 766
+Temperature = 270
+Light = 2503
+Light = 2508
+Humidity = 766
+Temperature = 270
+Light = 4095
+Light = 3602
+Humidity = 766
+Temperature = 270
+Light = 3389
+Light = 2525
+Humidity = 765
+Temperature = 270
+Light = 2496
+Light = 2495
+Light = 2495
+Humidity = 765
+Temperature = 270
+Light = 2489
+Light = 2476
+Humidity = 765
+Temperature = 270
+Light = 2472
+Light = 2475
+Humidity = 765
+Temperature = 270
+Light = 2475
+Light = 2475
+Humidity = 765
+Temperature = 270
+Light = 2476
+Light = 2477
+MANUAL LED: ON
+Humidity = 765
+Temperature = 270
+Light = 2058
+MANUAL LED: OFF
+MANUAL LED: ON
+Light = 2060
+MANUAL LED: OFF
+Humidity = 764
+Temperature = 270
+MANUAL LED: ON
+MANUAL LED: OFF
+MANUAL LED: ON
+MANUAL LED: OFF
+Light = 2472
+MANUAL LED: ON
+MANUAL LED: OFF
+MANUAL LED: ON
+MANUAL LED: OFF
+Light = 2477
+MANUAL LED: ON
+MANUAL LED: OFF
+Humidity = 764
+Temperature = 270
+MANUAL LED: ON
+MANUAL LED: OFF
+MANUAL LED: ON
+MANUAL LED: OFF
+MANUAL LED: ON
+MANUAL LED: OFF
+Light = 2471
+MANUAL LED: ON
+MANUAL LED: OFF
+MANUAL LED: ON
+MANUAL LED: OFF
+MANUAL LED: ON
+MANUAL LED: OFF
+MANUAL LED: ON
+MANUAL LED: OFF
+Light = 2461
+MANUAL LED: ON
+Humidity = 764
+Temperature = 270
+MANUAL LED: OFF
+MANUAL LED: ON
+MANUAL LED: OFF
+Light = 2476
+MANUAL LED: ON
+Light = 2060
+Humidity = 764
+Temperature = 270
+MANUAL LED: OFF
+Light = 2477
+Light = 2476
+Humidity = 763
+Temperature = 270
+Light = 2477
+MANUAL LED: ON
+Light = 2599
+Humidity = 763
+Temperature = 269
+Light = 2048
+Light = 2057
+Humidity = 763
+Temperature = 269
+Light = 2056
+Light = 2056
+Humidity = 763
+Temperature = 269
+Light = 2055
+Light = 2056
+Humidity = 763
+Temperature = 269
+Light = 2093
+Light = 2034
+Humidity = 763
+Temperature = 269
+Light = 2062
+Light = 2057
+Humidity = 763
+Temperature = 269
+Light = 2058
+MANUAL LED: OFF
+Light = 2478
+Humidity = 763
+Temperature = 269
+MANUAL LED: ON
+Light = 2665
+MANUAL LED: OFF
+MANUAL LED: ON
+Light = 3245
+Humidity = 763
+Temperature = 269
+MANUAL LED: OFF
+Light = 4095
+Light = 2585
+Humidity = 764
+Temperature = 269
+MANUAL LED: ON
+Light = 2093
+Light = 2340
+Humidity = 763
+Temperature = 269
+Light = 2360
+MANUAL LED: OFF
+MANUAL LED: ON
+MANUAL LED: OFF
+MANUAL LED: ON
+Light = 2235
+MANUAL LED: OFF
+Humidity = 763
+Temperature = 269
+MANUAL LED: ON
+Light = 2336
+Light = 2057
+Humidity = 761
+Temperature = 269
+MANUAL LED: OFF
+Light = 2459
+Light = 4095
+Humidity = 763
+Temperature = 269
+Light = 4095
+Light = 4095
+Humidity = 764
+Temperature = 269
+Light = 2909
+MANUAL LED: ON
+Light = 2043
+MANUAL LED: OFF
+Humidity = 764
+Temperature = 269
+MANUAL LED: ON
+Light = 2035
+MANUAL LED: OFF
+MANUAL LED: ON
+MANUAL LED: OFF
+Light = 2472
+MANUAL LED: ON
+MANUAL LED: OFF
+Humidity = 763
+Temperature = 269
+MANUAL LED: ON
+Light = 2037
+MANUAL LED: OFF
+Light = 2472
+MANUAL LED: ON
+Humidity = 764
+Temperature = 269
+MANUAL LED: OFF
+Light = 2467
+MANUAL LED: ON
+Light = 2037
+MANUAL LED: OFF
+Humidity = 764
+Temperature = 270
+Light = 2472
+MANUAL LED: ON
+MANUAL LED: OFF
+Light = 2471
+MANUAL LED: ON
+Humidity = 764
+Temperature = 270
+Light = 2038
+=========== LIGHT MODE: AUTO ===========
+Light = 2047
+Humidity = 764
+Temperature = 270
+Light = 2018
+=========== LIGHT MODE: MANUAL ===========
+Light = 2040
+=========== LIGHT MODE: AUTO ===========
+Humidity = 764
+Temperature = 270
+Light = 2042
+Light = 2039
+Humidity = 764
+Temperature = 270
+Light = 2041
+Light = 2030
+Humidity = 763
+Temperature = 269
+Light = 2028
+Light = 2033
+LED button ignored in AUTO mode.
+Humidity = 764
+Temperature = 269
+Light = 2680
+Light = 2032
+Humidity = 763
+Temperature = 269
+LED button ignored in AUTO mode.
+LED button ignored in AUTO mode.
+Light = 2037
+LED button ignored in AUTO mode.
+LED button ignored in AUTO mode.
+LED button ignored in AUTO mode.
+LED button ignored in AUTO mode.
+Light = 2668
+Humidity = 763
+Temperature = 269
+Light = 1999
+Light = 1999
+Humidity = 763
+Temperature = 269
+Light = 2037
+Light = 2114
+Humidity = 763
+Temperature = 269
+Light = 2188
+Light = 2687
+Humidity = 764
+Temperature = 269
+Light = 2007
+Light = 2002
+Humidity = 764
+Temperature = 269
+Light = 2025
+Light = 2021
+Humidity = 763
+Temperature = 269
+Light = 2023
+Light = 2022
+Humidity = 764
+Temperature = 269
+Light = 2025
+Light = 2026
+Humidity = 764
+Temperature = 269
+Light = 2044
+Light = 2044
+Humidity = 763
+Temperature = 269
+Light = 2044
+Light = 2059
+Humidity = 763
+Temperature = 269
+Light = 2043
+Light = 2044
+Humidity = 763
+Temperature = 269
+Light = 2045
+Light = 2043
+Humidity = 763
+Temperature = 269
+Light = 2043
+Light = 2047
+Humidity = 763
+Temperature = 269
+Light = 2051
+Light = 2050
+Humidity = 763
+Temperature = 269
+Light = 2052
+Light = 2039
+Humidity = 763
+Temperature = 269
+Light = 2039
+Light = 2036
+Light = 2035
+Humidity = 762
+Temperature = 269
+Light = 2035
+Light = 2047
+Humidity = 762
+Temperature = 269
+Light = 2044
+Light = 2053
+Humidity = 762
+Temperature = 269
+Light = 2059
+Light = 2065
+Humidity = 761
+Temperature = 269
+Light = 2062
+Light = 2060
+Humidity = 761
+Temperature = 269
+Light = 2063
+Light = 2058
+Humidity = 761
+Temperature = 269
+Light = 2060
+Light = 2087
+Humidity = 761
+Temperature = 269
+Light = 2086
+Light = 2073
+Humidity = 761
+Temperature = 269
+Light = 2071
+Light = 2082
+Humidity = 762
+Temperature = 269
+Light = 2104
+Light = 2077
+Humidity = 761
+Temperature = 269
+Light = 2087
+Light = 2073
+Humidity = 761
+Temperature = 268
+Light = 2075
+Light = 2075
+Humidity = 761
+Temperature = 268
+Light = 2077
+Light = 2075
+LED button ignored in AUTO mode.
+Humidity = 761
+Temperature = 268
+LED button ignored in AUTO mode.
+LED button ignored in AUTO mode.
+Light = 2073
+LED button ignored in AUTO mode.
+LED button ignored in AUTO mode.
+LED button ignored in AUTO mode.
+LED button ignored in AUTO mode.
+LED button ignored in AUTO mode.
+Light = 2075
+Humidity = 761
+Temperature = 268
+Light = 2073
+Light = 2067
+LED button ignored in AUTO mode.
+LED button ignored in AUTO mode.
+Humidity = 761
+Temperature = 268
+LED button ignored in AUTO mode.
+Light = 2074
+=========== LIGHT MODE: MANUAL ===========
+Light = 2062
+Humidity = 761
+Temperature = 268
+Light = 2061
+Light = 2060
+Humidity = 761
+Temperature = 268
+Light = 2062
+=========== LIGHT MODE: AUTO ===========
+Light = 2063
+Humidity = 760
+Temperature = 268
+Light = 2061
+Light = 2062
+Humidity = 761
+Temperature = 268
+Light = 2061
+Light = 2060
+Humidity = 761
+Temperature = 268
+Light = 2064
+Light = 2061
+=========== LIGHT MODE: MANUAL ===========
+Humidity = 761
+Temperature = 268
+=========== LIGHT MODE: AUTO ===========
+Light = 2063
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+Light = 2063
+Humidity = 760
+Temperature = 268
+=========== LIGHT MODE: MANUAL ===========
+Light = 2060
+Light = 2061
+Humidity = 760
+Temperature = 268
+=========== LIGHT MODE: AUTO ===========
+Light = 2063
+=========== LIGHT MODE: MANUAL ===========
+=========== LIGHT MODE: AUTO ===========
+Light = 2061
+Humidity = 760
+Temperature = 268
+=========== LIGHT MODE: MANUAL ===========
+Light = 2061
+MANUAL LED: OFF
+MANUAL LED: ON
+Light = 2062
+MANUAL LED: OFF
+MANUAL LED: ON
+MANUAL LED: OFF
+Humidity = 760
+Temperature = 268
+MANUAL LED: ON
+Light = 2058
+MANUAL LED: OFF
+MANUAL LED: ON
+Light = 2061
+MANUAL LED: OFF
+Humidity = 761
+Temperature = 268
+Light = 2523
+MANUAL LED: ON
+MANUAL LED: OFF
+Light = 2523
+MANUAL LED: ON
+MANUAL LED: OFF
+Humidity = 761
+Temperature = 268
+MANUAL LED: ON
+Light = 2061
+MANUAL LED: OFF
+Light = 2524
+MANUAL LED: ON
+Humidity = 761
+Temperature = 268
+Light = 2060
+MANUAL LED: OFF
+MANUAL LED: ON
+Light = 2059
+MANUAL LED: OFF
+Humidity = 761
+Temperature = 267
+Light = 2523
+MANUAL LED: ON
+MANUAL LED: OFF
+Light = 2522
+MANUAL LED: ON
+Humidity = 760
+Temperature = 267
+MANUAL LED: OFF
+Light = 2523
+=========== LIGHT MODE: AUTO ===========
+Light = 2524
+LED button ignored in AUTO mode.
+LED button ignored in AUTO mode.
+Humidity = 760
+Temperature = 267
+Light = 2012
+LED button ignored in AUTO mode.
+LED button ignored in AUTO mode.
+Light = 2013
+LED button ignored in AUTO mode.
+Humidity = 760
+Temperature = 267
+LED button ignored in AUTO mode.
+Light = 2039
+Light = 2038
+Humidity = 760
+Temperature = 267
+Light = 2039
+Light = 2057
+Humidity = 760
+Temperature = 267
+Light = 2055
+Light = 2054
+Humidity = 761
+Temperature = 267
+Light = 2047
+Light = 2053
+Humidity = 761
+Temperature = 267
+Light = 2055
+Light = 2053
+Humidity = 761
+Temperature = 267
+Light = 2053
+Light = 2056
+Humidity = 761
+Temperature = 267
+Light = 2055
+Light = 2057
+Humidity = 761
+Temperature = 267
+Light = 2057
+Light = 2063
+Humidity = 761
+Temperature = 267
+Light = 2062
